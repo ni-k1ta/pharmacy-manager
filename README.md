@@ -7,7 +7,7 @@
 
 A WPF desktop application for managing a pharmacy database: medications, warehouses, manufacturers, providers, purchases and sales, backed by SQL Server LocalDB.
 
-> This repository contains the compiled application only.
+> School project. This repository contains the compiled application only.
 
 ## Features
 
